@@ -1,0 +1,378 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /pkg_Q3
+=== Design Unit: work.pkg_Q3
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         14        na        na        na
+            Covergroup Bins         47        47         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg_Q3/ALSU_class/cvr_gp                       100.00%        100          -    Covered              
+    covered/total bins:                                    47         47          -                      
+    missing/total bins:                                     0         47          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALSU_cv                                100.00%        100          -    Covered              
+        covered/total bins:                                13         13          -                      
+        missing/total bins:                                 0         13          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint Cin_cv                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint reduction_A_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint reduction_B_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint direction_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint serial_in_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__0#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__1#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__2#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__3#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__4#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__5#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg_Q3::ALSU_class::cvr_gp     100.00%        100          -    Covered              
+    covered/total bins:                                    47         47          -                      
+    missing/total bins:                                     0         47          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_zero                                 15220          1          -    Covered              
+        bin A_data_max                                  15102          1          -    Covered              
+        bin A_data_min                                  15414          1          -    Covered              
+        bin A_data_walkingones[1]                        7942          1          -    Covered              
+        bin A_data_walkingones[2]                        7612          1          -    Covered              
+        default bin A_data_default                      45812                     -    Occurred             
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_zero                                 14710          1          -    Covered              
+        bin B_data_max                                  15470          1          -    Covered              
+        bin B_data_min                                  14572          1          -    Covered              
+        bin B_data_walkingones[1]                        4116          1          -    Covered              
+        bin B_data_walkingones[2]                        3740          1          -    Covered              
+        default bin B_data_default                      46676                     -    Occurred             
+    Coverpoint ALSU_cv                                100.00%        100          -    Covered              
+        covered/total bins:                                13         13          -                      
+        missing/total bins:                                 0         13          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin Bins_invalid                          194                     -    Occurred             
+        bin Bins_shift[SHIFT]                           20318          1          -    Covered              
+        bin Bins_shift[ROTATE]                          20332          1          -    Covered              
+        bin Bins_arith[ADD]                             20306          1          -    Covered              
+        bin Bins_arith[MULT]                            20328          1          -    Covered              
+        bin Bit_wise[OR]                                20324          1          -    Covered              
+        bin Bit_wise[XOR]                               20318          1          -    Covered              
+        bin add[ADD]                                    20306          1          -    Covered              
+        bin Bins_transition                                17          1          -    Covered              
+        bin shift[SHIFT]                                20318          1          -    Covered              
+        bin non_reduction[ADD]                          20306          1          -    Covered              
+        bin non_reduction[MULT]                         20328          1          -    Covered              
+        bin non_reduction[SHIFT]                        20318          1          -    Covered              
+        bin non_reduction[ROTATE]                       20332          1          -    Covered              
+    Coverpoint Cin_cv                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cin_0                                       61888          1          -    Covered              
+        bin cin_1                                       60232          1          -    Covered              
+    Coverpoint reduction_A_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_A_1                                  61356          1          -    Covered              
+    Coverpoint reduction_B_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_B_1                                  62044          1          -    Covered              
+    Coverpoint direction_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin direction_0                                 61144          1          -    Covered              
+        bin direction_1                                 60976          1          -    Covered              
+    Coverpoint serial_in_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin serial_in_0                                 61022          1          -    Covered              
+        bin serial_in_1                                 61098          1          -    Covered              
+    Cross #cross__0#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin first_MAX                                 652          1          -    Covered              
+            bin first_ZERO                                602          1          -    Covered              
+            bin first_MIN                                 608          1          -    Covered              
+    Cross #cross__1#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin secound_zero                            10282          1          -    Covered              
+            bin secound_one                             10024          1          -    Covered              
+    Cross #cross__2#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin third_zero                              20368          1          -    Covered              
+            bin third_one                               20282          1          -    Covered              
+    Cross #cross__3#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin fourth_zero                             10144          1          -    Covered              
+            bin fourth_one                              10174          1          -    Covered              
+    Cross #cross__4#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin fifth_zero                                744          1          -    Covered              
+            bin fifth_first                               744          1          -    Covered              
+            bin fifth_secound                             744          1          -    Covered              
+            bin sixth_zero                                462          1          -    Covered              
+            bin sixth_one                                 462          1          -    Covered              
+            bin sixth_two                                 462          1          -    Covered              
+    Cross #cross__5#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin seventh_zero                            20608          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg_Q3/ALSU_class/cvr_gp                       100.00%        100          -    Covered              
+    covered/total bins:                                    47         47          -                      
+    missing/total bins:                                     0         47          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALSU_cv                                100.00%        100          -    Covered              
+        covered/total bins:                                13         13          -                      
+        missing/total bins:                                 0         13          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint Cin_cv                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint reduction_A_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint reduction_B_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint direction_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint serial_in_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__0#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__1#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__2#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__3#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__4#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross #cross__5#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg_Q3::ALSU_class::cvr_gp     100.00%        100          -    Covered              
+    covered/total bins:                                    47         47          -                      
+    missing/total bins:                                     0         47          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_zero                                 15220          1          -    Covered              
+        bin A_data_max                                  15102          1          -    Covered              
+        bin A_data_min                                  15414          1          -    Covered              
+        bin A_data_walkingones[1]                        7942          1          -    Covered              
+        bin A_data_walkingones[2]                        7612          1          -    Covered              
+        default bin A_data_default                      45812                     -    Occurred             
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_zero                                 14710          1          -    Covered              
+        bin B_data_max                                  15470          1          -    Covered              
+        bin B_data_min                                  14572          1          -    Covered              
+        bin B_data_walkingones[1]                        4116          1          -    Covered              
+        bin B_data_walkingones[2]                        3740          1          -    Covered              
+        default bin B_data_default                      46676                     -    Occurred             
+    Coverpoint ALSU_cv                                100.00%        100          -    Covered              
+        covered/total bins:                                13         13          -                      
+        missing/total bins:                                 0         13          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin Bins_invalid                          194                     -    Occurred             
+        bin Bins_shift[SHIFT]                           20318          1          -    Covered              
+        bin Bins_shift[ROTATE]                          20332          1          -    Covered              
+        bin Bins_arith[ADD]                             20306          1          -    Covered              
+        bin Bins_arith[MULT]                            20328          1          -    Covered              
+        bin Bit_wise[OR]                                20324          1          -    Covered              
+        bin Bit_wise[XOR]                               20318          1          -    Covered              
+        bin add[ADD]                                    20306          1          -    Covered              
+        bin Bins_transition                                17          1          -    Covered              
+        bin shift[SHIFT]                                20318          1          -    Covered              
+        bin non_reduction[ADD]                          20306          1          -    Covered              
+        bin non_reduction[MULT]                         20328          1          -    Covered              
+        bin non_reduction[SHIFT]                        20318          1          -    Covered              
+        bin non_reduction[ROTATE]                       20332          1          -    Covered              
+    Coverpoint Cin_cv                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cin_0                                       61888          1          -    Covered              
+        bin cin_1                                       60232          1          -    Covered              
+    Coverpoint reduction_A_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_A_1                                  61356          1          -    Covered              
+    Coverpoint reduction_B_cv                         100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_B_1                                  62044          1          -    Covered              
+    Coverpoint direction_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin direction_0                                 61144          1          -    Covered              
+        bin direction_1                                 60976          1          -    Covered              
+    Coverpoint serial_in_cv                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin serial_in_0                                 61022          1          -    Covered              
+        bin serial_in_1                                 61098          1          -    Covered              
+    Cross #cross__0#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin first_MAX                                 652          1          -    Covered              
+            bin first_ZERO                                602          1          -    Covered              
+            bin first_MIN                                 608          1          -    Covered              
+    Cross #cross__1#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin secound_zero                            10282          1          -    Covered              
+            bin secound_one                             10024          1          -    Covered              
+    Cross #cross__2#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin third_zero                              20368          1          -    Covered              
+            bin third_one                               20282          1          -    Covered              
+    Cross #cross__3#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin fourth_zero                             10144          1          -    Covered              
+            bin fourth_one                              10174          1          -    Covered              
+    Cross #cross__4#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin fifth_zero                                744          1          -    Covered              
+            bin fifth_first                               744          1          -    Covered              
+            bin fifth_secound                             744          1          -    Covered              
+            bin sixth_zero                                462          1          -    Covered              
+            bin sixth_one                                 462          1          -    Covered              
+            bin sixth_two                                 462          1          -    Covered              
+    Cross #cross__5#                                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin seventh_zero                            20608          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

@@ -1,0 +1,23 @@
+property point_1;
+    @(posedge clk) a|=> ##1 b;
+endproperty
+point_1: assert property (point_1)
+    else $error("Assertion point_1 failed!");
+property point_2;
+    @(posedge clk) (a&&b) |-> ##[1:3]  c;
+endproperty
+point_2: assert property (point_2)
+    else $error("Assertion point_2 failed!");
+sequence s11b;
+@(posedge clk) ##2 ~b;
+endsequence
+property decoder;
+    @(posedge clk) $onehot(Y);
+endproperty
+decoder: assert property (decoder)
+    else $error("Assertion decoder failed!");
+property encoder;
+    @(posedge clk) (D==4'b0000) |=> ~valid;
+endproperty
+encoder: assert property (encoder)
+    else $error("Assertion encoder failed!");

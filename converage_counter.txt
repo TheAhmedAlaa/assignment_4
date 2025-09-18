@@ -1,0 +1,286 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /top/counter_/counter_sva_
+=== Design Unit: work.counter_sva
+=================================================================================
+
+Directive Coverage:
+    Directives                       7         7         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/top/counter_/counter_sva_/first_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(12)
+                                                                               578 Covered   
+/top/counter_/counter_sva_/secound_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(21)
+                                                                                79 Covered   
+/top/counter_/counter_sva_/third_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(32)
+                                                                                89 Covered   
+/top/counter_/counter_sva_/fourth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(43)
+                                                                                77 Covered   
+/top/counter_/counter_sva_/fifth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(51)
+                                                                                93 Covered   
+/top/counter_/counter_sva_/sixth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(60)
+                                                                                65 Covered   
+/top/counter_/counter_sva_/seventh_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(68)
+                                                                               237 Covered   
+
+=================================================================================
+=== Instance: /pkg_Q1
+=== Design Unit: work.pkg_Q1
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         50        50         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg_Q1/counter_class/Q2                        100.00%        100          -    Covered              
+    covered/total bins:                                    50         50          -                      
+    missing/total bins:                                     0         50          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint load                                   100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_1                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_transition_1                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_2                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_transition_2                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg_Q1::counter_class::Q2      100.00%        100          -    Covered              
+    covered/total bins:                                    50         50          -                      
+    missing/total bins:                                     0         50          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint load                                   100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        47          1          -    Covered              
+        bin auto[1]                                        35          1          -    Covered              
+        bin auto[2]                                        33          1          -    Covered              
+        bin auto[3]                                        42          1          -    Covered              
+        bin auto[4]                                        26          1          -    Covered              
+        bin auto[5]                                        35          1          -    Covered              
+        bin auto[6]                                        34          1          -    Covered              
+        bin auto[7]                                        43          1          -    Covered              
+        bin auto[8]                                        41          1          -    Covered              
+        bin auto[9]                                        33          1          -    Covered              
+        bin auto[10]                                       46          1          -    Covered              
+        bin auto[11]                                       45          1          -    Covered              
+        bin auto[12]                                       41          1          -    Covered              
+        bin auto[13]                                       44          1          -    Covered              
+        bin auto[14]                                       46          1          -    Covered              
+        bin auto[15]                                       46          1          -    Covered              
+    Coverpoint countout_1                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        47          1          -    Covered              
+        bin auto[1]                                        12          1          -    Covered              
+        bin auto[2]                                        12          1          -    Covered              
+        bin auto[3]                                        18          1          -    Covered              
+        bin auto[4]                                        13          1          -    Covered              
+        bin auto[5]                                        19          1          -    Covered              
+        bin auto[6]                                        18          1          -    Covered              
+        bin auto[7]                                        11          1          -    Covered              
+        bin auto[8]                                        12          1          -    Covered              
+        bin auto[9]                                        14          1          -    Covered              
+        bin auto[10]                                       27          1          -    Covered              
+        bin auto[11]                                       19          1          -    Covered              
+        bin auto[12]                                       14          1          -    Covered              
+        bin auto[13]                                       24          1          -    Covered              
+        bin auto[14]                                       19          1          -    Covered              
+        bin auto[15]                                       22          1          -    Covered              
+    Coverpoint countout_transition_1                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin max_zero                                        7          1          -    Covered              
+    Coverpoint countout_2                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        50          1          -    Covered              
+        bin auto[1]                                        15          1          -    Covered              
+        bin auto[2]                                        11          1          -    Covered              
+        bin auto[3]                                        18          1          -    Covered              
+        bin auto[4]                                        13          1          -    Covered              
+        bin auto[5]                                         9          1          -    Covered              
+        bin auto[6]                                        17          1          -    Covered              
+        bin auto[7]                                        25          1          -    Covered              
+        bin auto[8]                                        18          1          -    Covered              
+        bin auto[9]                                        12          1          -    Covered              
+        bin auto[10]                                       20          1          -    Covered              
+        bin auto[11]                                       20          1          -    Covered              
+        bin auto[12]                                       29          1          -    Covered              
+        bin auto[13]                                       19          1          -    Covered              
+        bin auto[14]                                       22          1          -    Covered              
+        bin auto[15]                                       24          1          -    Covered              
+    Coverpoint countout_transition_2                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_max                                       11          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg_Q1/counter_class/Q2                        100.00%        100          -    Covered              
+    covered/total bins:                                    50         50          -                      
+    missing/total bins:                                     0         50          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint load                                   100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_1                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_transition_1                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_2                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint countout_transition_2                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg_Q1::counter_class::Q2      100.00%        100          -    Covered              
+    covered/total bins:                                    50         50          -                      
+    missing/total bins:                                     0         50          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint load                                   100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        47          1          -    Covered              
+        bin auto[1]                                        35          1          -    Covered              
+        bin auto[2]                                        33          1          -    Covered              
+        bin auto[3]                                        42          1          -    Covered              
+        bin auto[4]                                        26          1          -    Covered              
+        bin auto[5]                                        35          1          -    Covered              
+        bin auto[6]                                        34          1          -    Covered              
+        bin auto[7]                                        43          1          -    Covered              
+        bin auto[8]                                        41          1          -    Covered              
+        bin auto[9]                                        33          1          -    Covered              
+        bin auto[10]                                       46          1          -    Covered              
+        bin auto[11]                                       45          1          -    Covered              
+        bin auto[12]                                       41          1          -    Covered              
+        bin auto[13]                                       44          1          -    Covered              
+        bin auto[14]                                       46          1          -    Covered              
+        bin auto[15]                                       46          1          -    Covered              
+    Coverpoint countout_1                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        47          1          -    Covered              
+        bin auto[1]                                        12          1          -    Covered              
+        bin auto[2]                                        12          1          -    Covered              
+        bin auto[3]                                        18          1          -    Covered              
+        bin auto[4]                                        13          1          -    Covered              
+        bin auto[5]                                        19          1          -    Covered              
+        bin auto[6]                                        18          1          -    Covered              
+        bin auto[7]                                        11          1          -    Covered              
+        bin auto[8]                                        12          1          -    Covered              
+        bin auto[9]                                        14          1          -    Covered              
+        bin auto[10]                                       27          1          -    Covered              
+        bin auto[11]                                       19          1          -    Covered              
+        bin auto[12]                                       14          1          -    Covered              
+        bin auto[13]                                       24          1          -    Covered              
+        bin auto[14]                                       19          1          -    Covered              
+        bin auto[15]                                       22          1          -    Covered              
+    Coverpoint countout_transition_1                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin max_zero                                        7          1          -    Covered              
+    Coverpoint countout_2                             100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                        50          1          -    Covered              
+        bin auto[1]                                        15          1          -    Covered              
+        bin auto[2]                                        11          1          -    Covered              
+        bin auto[3]                                        18          1          -    Covered              
+        bin auto[4]                                        13          1          -    Covered              
+        bin auto[5]                                         9          1          -    Covered              
+        bin auto[6]                                        17          1          -    Covered              
+        bin auto[7]                                        25          1          -    Covered              
+        bin auto[8]                                        18          1          -    Covered              
+        bin auto[9]                                        12          1          -    Covered              
+        bin auto[10]                                       20          1          -    Covered              
+        bin auto[11]                                       20          1          -    Covered              
+        bin auto[12]                                       29          1          -    Covered              
+        bin auto[13]                                       19          1          -    Covered              
+        bin auto[14]                                       22          1          -    Covered              
+        bin auto[15]                                       24          1          -    Covered              
+    Coverpoint countout_transition_2                  100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero_max                                       11          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/top/counter_/counter_sva_/first_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(12)
+                                                                               578 Covered   
+/top/counter_/counter_sva_/secound_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(21)
+                                                                                79 Covered   
+/top/counter_/counter_sva_/third_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(32)
+                                                                                89 Covered   
+/top/counter_/counter_sva_/fourth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(43)
+                                                                                77 Covered   
+/top/counter_/counter_sva_/fifth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(51)
+                                                                                93 Covered   
+/top/counter_/counter_sva_/sixth_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(60)
+                                                                                65 Covered   
+/top/counter_/counter_sva_/seventh_assertion_c 
+                                         counter_sva Verilog  SVA  counter_sva.sv(68)
+                                                                               237 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 7
+
+Total Coverage By Instance (filtered view): 100.00%
+
